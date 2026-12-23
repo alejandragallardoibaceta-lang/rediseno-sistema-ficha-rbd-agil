@@ -38,7 +38,7 @@ Los cambios se borran al recargar la página.
 - **Los 12 focos están a la vista**, con filtros en escritorio y móvil.
 - **El estado no depende solo del color:** siempre lleva texto o número.
 
-El detalle, los datos supuestos y lo que quedó fuera están en la nota de decisiones, al final del [PDF](docs/rediseno-sistema-ficha-y-rbd-agil.pdf).
+La idea principal, los fundamentos, el recorrido de cada persona y lo que falta confirmar están en el [PDF](docs/rediseno-sistema-ficha-y-rbd-agil.pdf).
 
 ## Archivos
 
@@ -48,7 +48,7 @@ El detalle, los datos supuestos y lo que quedó fuera están en la nota de decis
 | `estilos.css` | Colores, letras y componentes |
 | `prototipo.js` | Datos de ejemplo, filtros y navegación |
 | `capturas/` | Imágenes de las pantallas |
-| `docs/` | PDF con todas las pantallas y la nota de decisiones |
+| `docs/` | PDF con los cuatro recorridos en escritorio y móvil, los fundamentos y las decisiones |
 
 ## Accesibilidad
 
