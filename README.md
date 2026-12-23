@@ -59,6 +59,7 @@ La idea principal, los fundamentos, el recorrido de cada persona y lo que falta 
 
 ## Créditos
 
-- Diseño hecho con Claude, la IA de Anthropic. Algunas ideas y la base de los logos vienen de versiones hechas con ChatGPT.
+- Diseño y decisiones: Alejandra.
+- Claude, la IA de Anthropic, se usó como herramienta para dibujar las pantallas, redactar y programar el prototipo según sus indicaciones. ChatGPT aportó versiones para comparar, y de ahí salieron algunas ideas y la base de los logos.
 - Íconos: [Phosphor](https://phosphoricons.com), licencia MIT. Letra: Roboto, de uso libre.
 - El logo de Educación Pública y el de ClaveÚnica pertenecen a sus instituciones. Los de Sistema Ficha y RBD Ágil son una propuesta.
